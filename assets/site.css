@@ -1646,3 +1646,17 @@ section[id] { scroll-margin-top: 90px; }
   .header-phone, .header-actions .btn-gold { display: none; }
   .site-footer { padding-bottom: 96px; }
 }
+
+/* Revision 1: Fun Facts text and image side by side on desktop, stacked on mobile */
+.fun-facts-split { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr); gap: 56px; align-items: center; margin: 0 0 44px; }
+.fun-facts-copy .eyebrow { margin-top: 0; }
+.fun-facts-copy h3 { margin-top: 12px; }
+.fun-facts-copy p:last-child { margin-bottom: 0; }
+.fun-facts-split .fun-facts-media { margin: 0; }
+.fun-facts-split .fun-facts-media img { width: 100%; max-width: 480px; margin-left: auto; display: block; border-radius: 20px; box-shadow: var(--shadow-md); }
+@media (max-width: 960px) {
+  .fun-facts-split { grid-template-columns: 1fr; gap: 24px; margin-bottom: 32px; }
+  .fun-facts-split .fun-facts-media img { max-width: 560px; margin-left: auto; margin-right: auto; }
+}
+/* Revision 2: footer trust badge, no white box on the dark footer */
+.trust-badge { margin-top: 18px; width: 200px; max-width: 100%; height: auto; background: transparent; border-radius: 0; padding: 0; display: block; }
