@@ -37,7 +37,6 @@
     var menuOpen = document.body.classList.contains("menu-open");
     var show = window.scrollY > 360 && !menuOpen;
     bar.classList.toggle("is-visible", show);
-    bar.setAttribute("aria-hidden", show ? "false" : "true");
   }
   window.addEventListener("scroll", syncBar, { passive: true });
   window.addEventListener("resize", syncBar);
